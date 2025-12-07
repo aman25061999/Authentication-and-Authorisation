@@ -1,0 +1,13 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/test
+      database: test
+  security:
+    user:
+      password: disabled # just to avoid default generated password logs
+jwt:
+  secret: "change-this-secret-to-something-long-and-random"
+  expiration-ms: 3600000 # 1 hour
+server:
+  port: 8080
